@@ -1,0 +1,109 @@
+[
+ {
+  "asset": "assets/gallery/fig1_method.jpg",
+  "source_file": "/home/archie/supervisor_figs/simulation_overview_v1.png",
+  "renderer": "figure composition",
+  "dsad_frame": "colon_24_54",
+  "shows": "Paper Fig. 1: method on one DSAD frame (spectrum icons illustrative)",
+  "script": "method_fig/v4/onepath/layout_onepath_v3.py",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si0515_real.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si0515/world_clean/source/rgb.png",
+  "renderer": "input frame",
+  "dsad_frame": "small_intestine_05_15",
+  "shows": "Real DSAD frame",
+  "script": "-",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si0515_same_view.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/v13/a_src_notools.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "small_intestine_05_15",
+  "shows": "Our 3-D scene at the source camera, re-lit by simulated scope lights",
+  "script": "omni_fig/v2/rtx_omni_fig.py via v13/run_a_src.sh",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si0515_tools_smoke.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/e1_a4/endo_s15.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "small_intestine_05_15",
+  "shows": "New viewpoint, dVRK instruments, smoke simulated with NVIDIA Flow",
+  "script": "omni_fig/v2/rtx_omni_fig.py (smoke3 e1_a4)",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si2501_real.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/board30/dsad_small_intestine_25_01/world_clean/source/rgb.png",
+  "renderer": "input frame",
+  "dsad_frame": "small_intestine_25_01",
+  "shows": "Real DSAD frame",
+  "script": "-",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si2501_ours.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/v34/e_final.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "small_intestine_25_01",
+  "shows": "Larger viewpoint change, instruments and a smoke wisp from the tool tip (NVIDIA Flow)",
+  "script": "omni_fig/v2 run_e_wisp.sh (v34 tile 03)",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si1603_real.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/si16/world_clean/source/rgb.png",
+  "renderer": "input frame",
+  "dsad_frame": "small_intestine_16_03",
+  "shows": "Real DSAD frame",
+  "script": "-",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si1603_ours.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/v30/g.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "small_intestine_16_03",
+  "shows": "Close-up: tissue grasped and lifted (finite-element deformation)",
+  "script": "method_fig/v4/rtx_sim.py via si16/v21/run_v30.sh",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si1910_real.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si1910/world_clean/source/rgb.png",
+  "renderer": "input frame",
+  "dsad_frame": "small_intestine_19_10",
+  "shows": "Real DSAD frame",
+  "script": "-",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/pairs/si1910_ours.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx9/f.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "small_intestine_19_10",
+  "shows": "Instruments and added surface micro-relief",
+  "script": "omni_fig/v2/rtx_omni_fig.py via run_rtx9.sh f",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/gallery/stomach/rtx_endo.jpg",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/stomach_half/rtx/final2/endo.png",
+  "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+  "dsad_frame": "stomach_25_32",
+  "shows": "Virtual endoscope view: FEM grasp-and-pull, two da Vinci-style instruments",
+  "script": "method_fig/v4/rtx_views_wet.py",
+  "sam3_tool_free": true
+ },
+ {
+  "asset": "assets/scenes/dsad_stomach_25_32/inpainted.glb",
+  "source_file": "/mnt/data_ssd2/archie/spectral_worlds_work/surface_recon/out/dsad_stomach_25_32/smooth_s2.glb",
+  "dsad_frame": "stomach_25_32",
+  "shows": "smooth hole-free display surface (3D Photo Inpainting depth + thin-plate fill + LaMa colour for hidden regions; measured MoGe-3 tissue kept)",
+  "script": "surface_recon (27 Oct)",
+  "sam3_tool_free": true
+ }
+]

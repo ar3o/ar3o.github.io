@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyperLift</title>
+<meta name="description" content="HyperLift: 3D scenes from single surgical frames for hyperspectral view synthesis and simulation (IPCAI 2027, under review).">
+<meta property="og:title" content="HyperLift: 3D Scenes from Single Surgical Frames for Hyperspectral View Synthesis and Simulation">
+<meta property="og:image" content="assets/teaser/sim_08.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c8502c'/%3E%3Cpath d='M7 21c4-9 14-9 18 0' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261118f">
+<script>
+  try { const t = localStorage.getItem('hl-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">HyperLift</a>
+    <nav class="nav">
+      <a href="#abstract">Abstract</a>
+      <a href="#method">Method</a>
+      <a href="#explore">3-D viewer</a>
+      <a href="#simulation">Simulation</a>
+      <a href="#hsi">Hyperspectral</a>
+      <a href="#experiments">Experiments</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch dark / light theme" title="Switch theme">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ===================== title ===================== -->
+<section class="hero">
+  <div class="wrap center">
+    <h1>HyperLift: 3D Scenes from Single Surgical Frames<br>for Hyperspectral View Synthesis and Simulation</h1>
+    <div class="authors"><span class="ph">[Authors]</span></div>
+    <div class="affils"><span class="ph">[Affiliations]</span></div>
+    <div class="venue">IPCAI 2027 (under review)</div>
+    <div class="links">
+      <a class="btn" href="#" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Paper <span class="soon">soon</span></a>
+      <a class="btn" href="#" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>arXiv <span class="soon">soon</span></a>
+      <a class="btn" href="#" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>Code <span class="soon">soon</span></a>
+      <a class="btn" href="#" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>Omniverse extension <span class="soon">soon</span></a>
+      <a class="btn" href="#bibtex"><svg viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>BibTeX</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <figure class="teaser">
+      <div class="onesixteen">
+        <img class="input" src="assets/teaser/input.jpg" alt="Input: DSAD small intestine 05/15, a single RGB frame" width="1076" height="800">
+        <div class="sims">
+          <img src="assets/teaser/sim_01.jpg?v=20261118f" alt="Omniverse simulation: source camera, re-lit by the simulated scope lights" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_02.jpg?v=20261118f" alt="Omniverse simulation: new viewpoint, two simulated instruments" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_03.jpg?v=20261118f" alt="Omniverse simulation: endoscope moved close, dimmer light" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_04.jpg?v=20261118f" alt="Omniverse simulation: endoscope turned 40 deg and tilted; its lights move with it" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_05.jpg?v=20261118f" alt="Omniverse simulation: view from above" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_06.jpg?v=20261118f" alt="Omniverse simulation: side view" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_07.jpg?v=20261118f" alt="Omniverse simulation: low-angle endoscope view, instruments converging (32-spp camera probe for Fig. 2)" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_08.jpg?v=20261118f" alt="Omniverse simulation: NVIDIA Flow smoke, approved paper setting (Fig. 2c)" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_09.jpg?v=20261118f" alt="Omniverse simulation: camera behind the endoscope tip (its shaft in view)" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_10.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke, light (earlier moment)" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_11.jpg?v=20261118f" alt="Omniverse simulation: steep endoscope view, wet film highlight (32-spp camera probe; cropped to the right, away from the sheet edge)" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_12.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke rendered as a grey scattering veil" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_13.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke, dense puff at the instrument tips" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_14.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke, light grey, wide" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_15.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke pulled towards the endoscope, lit by its lights" loading="eager" width="800" height="640">
+          <img src="assets/teaser/sim_16.jpg?v=20261118f" alt="Omniverse simulation: Flow smoke, very dense" loading="eager" width="800" height="640">
+        </div>
+      </div>
+      <figcaption>Left: one DSAD frame with no instruments in it. Right: 16 path-traced NVIDIA Omniverse (Isaac Sim) simulations of its 3-D scene:
+        new viewpoints, simulated scope lights and instruments, and NVIDIA Flow smoke.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== abstract ===================== -->
+<section id="abstract">
+  <div class="wrap narrow">
+    <h2>Abstract</h2>
+    <p><b>Purpose.</b> New training views are commonly generated from real surgical frames with a homography, a 2-D warp that treats the
+      scene as flat. For hyperspectral imaging, where data are scarce and each camera has its own bands, generative alternatives do not
+      exist. We propose that 3-D views rendered from a single frame are geometrically closer to real camera motion than a homography, and
+      evaluate how useful they are as training data.</p>
+    <p><b>Methods.</b> A single RGB or 16-band hyperspectral frame is turned into a textured 3-D surface with a monocular geometry model
+      and rendered from a virtual endoscope. This functions like a homography and spatially translates measured pixels, labels, and
+      correspondences. Unlike a homography, it reproduces parallax and occlusion.</p>
+    <p><b>Results.</b> On ex vivo kidneys with robot-measured camera motion, 3-D views predicted the real hyperspectral view with an
+      8–29&nbsp;% lower prediction error than the camera-facing homography. As training data for hyperspectral keypoints and for organ
+      segmentation pre-training, 3-D views scored higher than a homography of the same motion. Keypoints trained on 3-D views, without
+      robot pairs, also scored higher than keypoints trained on robot pairs or a homography.</p>
+    <p><b>Conclusion.</b> 3-D views are a geometrically more faithful alternative to homography that additionally give 3-D scenes for
+      simulation, and we will release the code as an NVIDIA Omniverse extension.</p>
+  </div>
+</section>
+
+<!-- ===================== method ===================== -->
+<section id="method">
+  <div class="wrap">
+    <h2>Method</h2>
+    <figure class="fig">
+      <img src="assets/gallery/fig1_method.jpg" alt="Method applied to one DSAD frame" loading="lazy">
+      <figcaption>The method applied to one DSAD frame. (a) Input frame with its organ label (cyan). (b) Monocular depth prediction.
+        (c) Highlight and shading removal. (d) 3-D surface with the source camera (grey) and virtual endoscopes. (e) Rendered new views
+        with the carried label. Dots: the same surface points. Spectrum icons are illustrative.</figcaption>
+    </figure>
+    <div class="stages">
+      <div><h3>Depth and masking</h3><p>MoGe-3 predicts the depth of every pixel, which is placed in 3-D along its viewing ray using the
+        camera intrinsics. Instruments are masked with SAM 3 text prompts, because a single frame shows only their front and they would
+        become flat cut-outs in 3-D.</p></div>
+      <div><h3>Highlight and shading removal</h3><p>For simulation, specular highlights are detected and filled band by band, and the
+        shading of the capture light is divided out with a near-field point-light model of the endoscope, so that the scene can be
+        relit.</p></div>
+      <div><h3>3-D surface</h3><p>Neighbouring pixels form a triangle mesh. Triangles across depth jumps or seen nearly edge-on are not
+        surface, so nothing is stretched between foreground and background. Each vertex keeps its pixel's spectrum and label.</p></div>
+      <div><h3>New views</h3><p>A virtual endoscope renders the surface from new positions. Near and far structures shift by different
+        amounts (parallax), and tissue hidden in the input frame stays empty and is excluded from training.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== interactive 3-D ===================== -->
+<section id="explore">
+  <div class="wrap">
+    <h2>Interactive 3-D surfaces</h2>
+    <p class="lede center">Mesh produced by the pipeline from one DSAD frame. Drag to orbit, scroll to zoom. The orange frustum is the source camera.</p>
+    <div class="card">
+      <div class="scene-tabs" id="exploreTabs"></div>
+      <div class="viewer" id="exploreViewer">
+        <div class="placeholder"><img src="assets/scenes/dsad_stomach_25_32/photo.jpg" alt=""><div class="inner">
+          <button class="btn loadbtn" id="exploreLoad">Load 3-D viewer</button></div></div>
+        <div class="status" id="exploreStatus"></div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><span class="lab">Texture</span><div class="seg" id="exTex"></div></div>
+        <div class="ctl"><span class="lab">Geometry</span><div class="seg" id="exGeo"><button data-v="1" class="on">MoGe-3 surface</button><button data-v="0">Plane (homography)</button></div></div>
+        <div class="ctl"><span class="lab">Hidden regions</span><div class="seg" id="exSurf"><button data-v="mesh" class="on">Empty</button><button data-v="inp">Filled</button></div></div>
+        <div class="ctl"><span class="lab">View</span>
+          <button class="iconbtn" data-view="source">Source</button>
+          <button class="iconbtn" data-view="oblique">Oblique</button>
+          <button class="iconbtn" data-view="side">Side</button>
+          <button class="iconbtn" id="exRotate">Rotate</button></div>
+      </div>
+    </div>
+    <p class="note"><b>Plane</b>: the flat scene that a homography of the same camera motion assumes. <b>Filled</b>: tissue hidden behind
+      folds filled with a smooth surface (3D Photo Inpainting depth, LaMa colour), used for display only.</p>
+  </div>
+</section>
+
+<!-- ===================== simulation ===================== -->
+<section id="simulation">
+  <div class="wrap">
+    <h2>Simulation in NVIDIA Omniverse</h2>
+    <p class="lede center">The surfaces are exported as USD scenes for NVIDIA Isaac Sim / Omniverse, which places real tissue, with its measured
+      colours or spectra and labels, inside a full simulation platform. Below are the scenes behind the paper's path-traced renders.</p>
+    <div class="card">
+      <div class="scene-tabs" id="paperTabs"></div>
+      <div class="split">
+        <div class="viewer" id="paperViewer">
+          <div class="placeholder"><img src="assets/gallery/stomach/rtx_endo.jpg" alt=""><div class="inner">
+            <button class="btn loadbtn" id="paperLoad">Load scene</button></div></div>
+          <div class="status" id="paperStatus"></div>
+          <span class="tag">Interactive (WebGL)</span>
+        </div>
+        <div class="split-img"><img id="paperRender" alt=""><span class="tag" id="paperRenderTag">Omniverse RTX render</span></div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><span class="lab">State</span><div class="seg" id="paperState">
+          <button data-v="rest">Tissue only</button><button data-v="pre">Grasped</button><button data-v="post" class="on">Pulled (FEM)</button></div></div>
+        <div class="ctl"><span class="lab">View</span>
+          <button class="iconbtn" data-pview="paper" id="paperCamBtn">Render camera</button>
+          <button class="iconbtn" data-pview="source">Source</button>
+          <button class="iconbtn" data-pview="side">Side</button></div>
+      </div>
+    </div>
+    <p class="note">Left: the scene in the browser (same geometry, texture, finite-element states and instrument poses; real-time
+      materials and lights). Right: the path-traced render. The finite-element pull is a simulation, not validated tissue mechanics.
+      <span id="paperProv"></span></p>
+
+  </div>
+</section>
+
+<!-- ===================== hyperspectral ===================== -->
+<section id="hsi">
+  <div class="wrap">
+    <h2>Hyperspectral scenes</h2>
+    <p class="lede center">Every vertex keeps all bands of its pixel. XenoLearning frames (TIVITA camera, 20 bands, 500–940 nm) lifted to 3-D:
+      slide through the bands and click the tissue to plot its spectrum.</p>
+    <div class="card hsi">
+      <div>
+        <div class="scene-tabs" id="hsiTabs"></div>
+        <div class="viewer" id="hsiViewer">
+          <div class="placeholder"><img src="assets/scenes/xeno_P190_142543/photo.jpg" alt=""><div class="inner">
+            <button class="btn loadbtn" id="hsiLoad">Load 3-D viewer</button></div></div>
+          <div class="status" id="hsiStatus"></div>
+        </div>
+        <div class="controls">
+          <div class="ctl"><span class="lab">Band</span><input type="range" id="hsiBand" min="0" max="19" value="6" style="width:200px">
+            <button class="iconbtn" id="hsiPlay">Play</button></div>
+          <div class="ctl"><div class="seg" id="hsiTex"><button data-v="band" class="on">Band</button><button data-v="photo">Pseudo-RGB</button></div></div>
+          <div class="ctl"><div class="seg" id="hsiCmap"><button data-v="viridis" class="on">Viridis</button><button data-v="grey">Grey</button></div></div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="pad" style="padding-bottom:0"><div class="wl" id="hsiWl">575 nm</div>
+          <div class="note" style="margin-top:4px">Solid: measured reflectance. Dashed: highlight-repaired. Click the plot to pick a band.</div></div>
+        <div class="spec-wrap" id="specWrap"><svg id="specSvg" role="img" aria-label="Spectra at selected points"></svg><div class="tooltip" id="specTip"></div></div>
+        <div class="pinlist" id="pinList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== experiments ===================== -->
+<section id="experiments">
+  <div class="wrap narrow">
+    <h2>Experiments</h2>
+    <p>Each experiment compares 3-D views with a homography of the same camera motion, using the same masks, so the two differ only in how
+      the pixels move.</p>
+    <div class="exp">
+      <div><h3>Predicting real views after camera motion</h3><p>From one hyperspectral frame of ex vivo porcine kidneys and a
+        robot-measured camera motion, we predict the view after the motion. 3-D views were closer to the real recorded view than the
+        homography in every rotation range, and closed more than half of the gap to the same 3-D view built from measured stereo depth.</p></div>
+      <div><h3>Hyperspectral keypoints</h3><p>A hyperspectral keypoint detector (HyKey) was trained on 3-D views of single frames instead of
+        homographies and recorded robot pairs. Keypoints trained on 3-D views scored highest, without any robot pairs.</p></div>
+      <div><h3>Segmentation pre-training with few labels</h3><p>On DSAD, segmentation backbones were pre-trained on unlabelled frames and
+        their 3-D views with a dense contrastive loss. 3-D-view pre-training scored higher than homography pre-training, most clearly with
+        few labelled frames.</p></div>
+    </div>
+    <p class="note">The kidney recordings used in the first two experiments are not shown on this page. Full numbers are in the paper.</p>
+  </div>
+</section>
+
+<!-- ===================== related + bibtex ===================== -->
+<section id="related">
+  <div class="wrap narrow">
+    <h2>Built on</h2>
+    <ul class="built">
+      <li><a href="https://arxiv.org/abs/2607.17967">MoGe-3</a> monocular geometry for the per-pixel 3-D points.</li>
+      <li><a href="https://github.com/facebookresearch/sam3">SAM 3</a> with fixed text prompts for instrument masks.</li>
+      <li><a href="https://github.com/advimman/lama">LaMa</a> for highlight and hidden-region inpainting.</li>
+      <li><a href="https://shihmengli.github.io/3D-Photo-Inpainting/">3D Photo Inpainting</a> depth for the display-only filled surfaces.</li>
+      <li><a href="https://developer.nvidia.com/isaac/sim">NVIDIA Isaac Sim / Omniverse</a> for simulation and path-traced rendering.</li>
+      <li>Data: DSAD (Carstens et al., Sci Data 2023) and XenoLearning <span class="ph">[reference]</span>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="bibtex">
+  <div class="wrap narrow">
+    <h2>BibTeX</h2>
+    <pre class="bib" id="bib">@inproceedings{hyperlift2027,
+  title     = {HyperLift: 3D Scenes from Single Surgical Frames for
+               Hyperspectral View Synthesis and Simulation},
+  author    = {[Authors]},
+  booktitle = {[Venue]},
+  year      = {2027}
+}<button class="iconbtn copy" id="copyBib">Copy</button></pre>
+    <h3 style="margin-top:28px">Acknowledgements</h3>
+    <p class="note" style="margin-top:4px"><span class="ph">[Acknowledgements and funding]</span></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap center">All images, videos and 3-D models on this page are outputs of the HyperLift pipeline and its Omniverse extension on
+  DSAD and XenoLearning frames without instruments; instruments, smoke and deformation are simulated. 3-D viewer: three.js (MIT).</div></footer>
+<script type="module" src="js/main.js?v=20261118f"></script>
+</body>
+</html>

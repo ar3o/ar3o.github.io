@@ -1,0 +1,54 @@
+{
+ "id": "stomach_25_32",
+ "title": "Stomach 25/32: grasp and pull",
+ "frame": "DSAD stomach, surgery 25, image 32",
+ "fem": "finite-element grasp-and-pull (spectral_omni_physics TissueBody, colon preset), half lift (Archie, 28 Oct)",
+ "used_in": "Omniverse RTX stomach renders (method_fig/v4/stomach_half/rtx/final2) and the Blender Cycles hero renders",
+ "tissue_source": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/stomach_smooth/tissue.npz",
+ "texture_source": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/stomach_smooth/tex_delit_cutref_lin16.png",
+ "fem_source": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/stomach_half/assets/fem_pull.npz",
+ "vertices": 89690,
+ "faces": 170000,
+ "original_vertices": 495170,
+ "original_faces": 980960,
+ "tools": [
+  {
+   "tool": "PSM1",
+   "state": "post"
+  },
+  {
+   "tool": "PSM1",
+   "state": "pre"
+  },
+  {
+   "tool": "PSM2",
+   "state": "both"
+  }
+ ],
+ "metres_per_unit": 0.02819869597206891,
+ "max_displacement_mm": 4.89931583404541,
+ "pivot": [
+  0.0,
+  2.3700811862945557,
+  0.0
+ ],
+ "src_centre": [
+  -0.09888405352830887,
+  4.180069923400879,
+  1.8720691204071045
+ ],
+ "decimation": "pymeshlab quadric edge collapse, optimalplacement=False (kept vertices are original vertices)",
+ "paper_camera": {
+  "eye": [
+   0.6662558317184448,
+   4.027568340301514,
+   1.427032232284546
+  ],
+  "target": [
+   0.00559255201369524,
+   2.3849449157714844,
+   0.326477587223053
+  ],
+  "vfov_deg": 40.94455903948385
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "small_intestine_16_03",
+ "title": "Small intestine 16/03: close-up pull",
+ "frame": "DSAD small intestine, surgery 16, image 03",
+ "fem": "finite-element grasp-and-pull (lift 7 mm, max 6.0 mm)",
+ "used_in": "paper Fig. 2 (g)",
+ "tissue_source": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/si16/assets/cut_tissue.npz",
+ "texture_source": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/si16/assets/cut_tex_hr.png",
+ "fem_source": "/mnt/data_ssd2/archie/spectral_worlds_work/method_fig/v4/si16/assets/fem_pull.npz",
+ "vertices": 90245,
+ "faces": 170000,
+ "original_vertices": 299560,
+ "original_faces": 588630,
+ "tools": [
+  {
+   "tool": "PSM1",
+   "state": "post"
+  },
+  {
+   "tool": "PSM1",
+   "state": "pre"
+  },
+  {
+   "tool": "PSM2",
+   "state": "both"
+  }
+ ],
+ "metres_per_unit": 0.025806938680737423,
+ "max_displacement_mm": 6.034416198730469,
+ "pivot": [
+  0.0,
+  3.126964807510376,
+  0.0
+ ],
+ "src_centre": [
+  0.23425152897834778,
+  5.453722953796387,
+  2.0351665019989014
+ ],
+ "decimation": "pymeshlab quadric edge collapse, optimalplacement=False (kept vertices are original vertices)"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "small_intestine_05_15",
+ "title": "Small intestine 05/15: instruments",
+ "frame": "DSAD small intestine, surgery 5, image 15",
+ "fem": "instruments posed on the surface (no tissue displacement)",
+ "used_in": "paper Fig. 2 (b, c)",
+ "tissue_source": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si0515_smooth/tissue.npz",
+ "texture_source": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si0515_smooth/tex_delit_cutref_srgb8.png",
+ "fem_source": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si0515/assets/fem_pull.npz",
+ "vertices": 86502,
+ "faces": 170000,
+ "original_vertices": 420755,
+ "original_faces": 838506,
+ "tools": [
+  {
+   "tool": "PSM1",
+   "state": "post"
+  },
+  {
+   "tool": "PSM1",
+   "state": "pre"
+  },
+  {
+   "tool": "PSM2",
+   "state": "both"
+  }
+ ],
+ "metres_per_unit": 0.03776091908853243,
+ "max_displacement_mm": 0.0,
+ "pivot": [
+  0.0,
+  0.7400989532470703,
+  0.0
+ ],
+ "src_centre": [
+  -0.28996118903160095,
+  2.678103446960449,
+  0.8051438927650452
+ ],
+ "decimation": "pymeshlab quadric edge collapse, optimalplacement=False (kept vertices are original vertices)"
+}

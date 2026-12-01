@@ -1,0 +1,39 @@
+{
+ "id": "dsad_stomach_25_32",
+ "title": "Stomach",
+ "source": "DSAD stomach, surgery 25, image 32",
+ "kind": "dsad",
+ "world": "/mnt/data_ssd2/archie/spectral_worlds_runs/cavity_demo_v2/dsad_stomach_25_32/world",
+ "width": 640,
+ "height": 512,
+ "intrinsics": [
+  [
+   519.3358154296875,
+   0.0,
+   301.89027913411456
+  ],
+  [
+   0.0,
+   519.2303670247396,
+   251.40286254882812
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "vertices": 74153,
+ "faces": 145773,
+ "stride": 2,
+ "median_depth": 2.6739476919174194,
+ "textures": {
+  "depth": "depth.jpg",
+  "photo": "photo.jpg",
+  "clean": "clean.jpg",
+  "labels": "labels.jpg"
+ },
+ "clean_gain": 0.8576311469078064,
+ "label_name": "stomach",
+ "label_note": "DSAD binary organ annotation (Carstens et al. 2023, CC BY 4.0)"
+}

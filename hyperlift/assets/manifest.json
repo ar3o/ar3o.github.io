@@ -1,0 +1,13 @@
+{
+"scenes": {
+"dsad_stomach_25_32": "Stomach",
+"xeno_P190_142543": "Open abdomen, 20 bands",
+"xeno_P191_154649": "Open abdomen, 20 bands"
+},
+"paper3d": {
+"small_intestine_05_15": "Small intestine 05/15: instruments",
+"small_intestine_16_03": "Small intestine 16/03: close-up pull",
+"small_intestine_19_10": "Small intestine 19/10: instruments",
+"stomach_25_32": "Stomach 25/32: grasp and pull"
+}
+}

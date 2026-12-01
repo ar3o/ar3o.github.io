@@ -1,0 +1,91 @@
+{
+ "input_frame": {
+  "asset": "assets/teaser/input.jpg",
+  "file": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/si0515/world_clean/source/rgb.png",
+  "dsad_frame": "small_intestine_05_15",
+  "sam3_tool_free": true
+ },
+ "renderer": "NVIDIA Omniverse RTX path tracing (Isaac Sim 6.1)",
+ "shots": [
+  {
+   "asset": "assets/teaser/sim_01.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/v15/a_src_notools.d/endo.png",
+   "shows": "source camera, re-lit by the simulated scope lights"
+  },
+  {
+   "asset": "assets/teaser/sim_02.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx9/b.png",
+   "shows": "new viewpoint, two simulated instruments"
+  },
+  {
+   "asset": "assets/teaser/sim_03.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx8/c_close1.png",
+   "shows": "endoscope moved close, dimmer light"
+  },
+  {
+   "asset": "assets/teaser/sim_04.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx8/d_turn.png",
+   "shows": "endoscope turned 40 deg and tilted; its lights move with it"
+  },
+  {
+   "asset": "assets/teaser/sim_05.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx9/d.png",
+   "shows": "view from above"
+  },
+  {
+   "asset": "assets/teaser/sim_06.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/rtx9/c.png",
+   "shows": "side view"
+  },
+  {
+   "asset": "assets/teaser/sim_07.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/probe/c3.png",
+   "shows": "low-angle endoscope view, instruments converging (32-spp camera probe for Fig. 2)"
+  },
+  {
+   "asset": "assets/teaser/sim_08.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/e1_a4/endo_s15.png",
+   "shows": "NVIDIA Flow smoke, approved paper setting (Fig. 2c)"
+  },
+  {
+   "asset": "assets/teaser/sim_09.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/acand/A1_final.png",
+   "shows": "camera behind the endoscope tip (its shaft in view)"
+  },
+  {
+   "asset": "assets/teaser/sim_10.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/e1_a/endo_s10.png",
+   "shows": "Flow smoke, light (earlier moment)"
+  },
+  {
+   "asset": "assets/teaser/sim_11.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/probe/d4.png",
+   "shows": "steep endoscope view, wet film highlight (32-spp camera probe; cropped to the right, away from the sheet edge)"
+  },
+  {
+   "asset": "assets/teaser/sim_12.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/v16/smoke/alb05/endo_s15.png",
+   "shows": "Flow smoke rendered as a grey scattering veil"
+  },
+  {
+   "asset": "assets/teaser/sim_13.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/s8_a/endo_s25.png",
+   "shows": "Flow smoke, dense puff at the instrument tips"
+  },
+  {
+   "asset": "assets/teaser/sim_14.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/s8_c/endo_s25.png",
+   "shows": "Flow smoke, light grey, wide"
+  },
+  {
+   "asset": "assets/teaser/sim_15.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/f1_b/endo_s25.png",
+   "shows": "Flow smoke pulled towards the endoscope, lit by its lights"
+  },
+  {
+   "asset": "assets/teaser/sim_16.jpg",
+   "render": "/mnt/data_ssd2/archie/spectral_worlds_work/hero_gallery/omni_fig/v2/smoke3/e1_a2/endo_s50.png",
+   "shows": "Flow smoke, very dense"
+  }
+ ]
+}
